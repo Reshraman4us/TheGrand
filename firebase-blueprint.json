@@ -1,0 +1,62 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User account and loyalty information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "loyaltyPoints": { "type": "integer" },
+        "favorites": { "type": "array", "items": { "type": "string" } },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email"]
+    },
+    "Order": {
+      "title": "Food Order",
+      "description": "Customer food order details",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "items": { "type": "array" },
+        "total": { "type": "number" },
+        "status": { "type": "string", "enum": ["pending", "confirmed", "preparing", "ready", "delivered", "cancelled"] },
+        "type": { "type": "string", "enum": ["dine-in", "delivery", "pickup"] },
+        "tableNumber": { "type": "string" },
+        "address": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      }
+    },
+    "Reservation": {
+      "title": "Table Reservation",
+      "description": "Table and event booking",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "date": { "type": "string" },
+        "time": { "type": "string" },
+        "partySize": { "type": "integer" },
+        "type": { "type": "string", "enum": ["Standard", "VIP", "Event", "Private Room"] },
+        "status": { "type": "string", "enum": ["requested", "confirmed", "cancelled"] },
+        "specialRequests": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      }
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Store user profiles"
+    },
+    "/orders/{orderId}": {
+      "schema": "Order",
+      "description": "Centralized orders for the restaurant"
+    },
+    "/reservations/{resId}": {
+      "schema": "Reservation",
+      "description": "Manage table bookings"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "categories": ["All", "Appetizers", "Main Course", "Signature", "Desserts", "Cocktails"],
+  "items": [
+    {
+      "id": "1",
+      "name": "Dry-Aged Wagyu Ribeye",
+      "description": "32-day dry-aged Japanese Wagyu, served with truffle marrow butter and roasted garlic bouquet.",
+      "price": 95,
+      "category": "Signature",
+      "image": "/src/assets/images/signature_dish_steak_1779119668435.png",
+      "calories": 920,
+      "tags": ["Premium", "Keto", "High Protein", "Non-Veg"]
+    },
+    {
+      "id": "2",
+      "name": "Amber Sunset Cocktail",
+      "description": "Bespoke blend of aged bourbon, blood orange reduction, and aromatic bitters with a gold leaf finish.",
+      "price": 28,
+      "category": "Cocktails",
+      "image": "/src/assets/images/signature_cocktail_1779119683624.png",
+      "tags": ["Alcoholic", "Signature", "Vegan"]
+    },
+    {
+      "id": "3",
+      "name": "Wild Mushroom Truffle Arancini",
+      "description": "Crispy arborio rice spheres stuffed with porcini and white truffle oil, served over saffron aioli.",
+      "price": 22,
+      "category": "Appetizers",
+      "calories": 450,
+      "tags": ["Vegetarian", "Dairy Free"]
+    },
+    {
+      "id": "4",
+      "name": "Glacier Scallops",
+      "description": "Pan-seared Hokkaido scallops with pea purée, mint oil, and crispy pancetta.",
+      "price": 48,
+      "category": "Main Course",
+      "calories": 380,
+      "tags": ["Seafood", "Gluten Free", "Non-Veg"]
+    },
+    {
+      "id": "5",
+      "name": "Velvet Chocolate Dome",
+      "description": "70% Dark chocolate mousse with a raspberry coulis core and gold hazelnut crumble.",
+      "price": 18,
+      "category": "Desserts",
+      "calories": 620,
+      "tags": ["Sweet", "Vegetarian"]
+    },
+    {
+        "id": "6",
+        "name": "Ocean Caviar Plate",
+        "description": "Osetra caviar served with traditional blinis, crème fraîche, and chives.",
+        "price": 145,
+        "category": "Signature",
+        "tags": ["Luxury", "Seafood"]
+    }
+
+  ]
+}
